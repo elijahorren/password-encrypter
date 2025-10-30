@@ -1,0 +1,6 @@
+# Requirements for Simple Encryption App
+# Tkinter comes preinstalled with Python, but is listed here for clarity.
+
+tkinter
+
+# pyinstaller  # for building an .exe version
